@@ -1,0 +1,63 @@
+:root {
+  /* Primary - Inspired by traditional markets */
+  --market-earth: #8B4513;      /* Deep terracotta - warmth of clay */
+  --spice-saffron: #FF9933;     /* Vibrant saffron - energy & spice */
+  --fresh-mint: #00B894;        /* Fresh mint - growth & freshness */
+  
+  /* Secondary - Modern accents */
+  --golden-sand: #F7DC6F;       /* Golden sand - premium feel */
+  --indigo-night: #2C3E50;      /* Deep indigo - trust & reliability */
+  --clay-light: #EDBB99;        /* Light clay - soft backgrounds */
+  
+  /* Neutrals */
+  --paper-white: #FAF3E0;       /* Parchment paper */
+  --charcoal: #2D3436;          /* Deep text */
+  --stone: #636E72;             /* Secondary text */
+}
+
+/* Display Font - Modern Arabic elegance */
+@import url('https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&display=swap');
+
+/* Body Font - Clean readability */
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Font Scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 1.875rem;
+  --text-4xl: 2.25rem;
+  --text-5xl: 3rem;
+  --text-6xl: 3.75rem;
+}
+
+@layer utilities {
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+  
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+  
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .bg-gradient-market {
+    background: linear-gradient(135deg, 
+      theme('colors.market-earth') 0%,
+      theme('colors.spice-saffron') 50%,
+      theme('colors.fresh-mint') 100%
+    );
+  }
+}
